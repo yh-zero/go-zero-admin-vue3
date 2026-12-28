@@ -1,3 +1,10 @@
+> [!TIP]
+> **新项目推荐使用 [go-zero-admin 全栈版](https://github.com/yh-zero/go-zero-admin)**
+>
+> 主仓库已包含 go-zero 后端和 React 前端，支持部门数据权限、多租户、Dify 工作流和 RAGFlow 知识库。可按[快速开始](https://github.com/yh-zero/go-zero-admin#快速开始)用 Docker Compose 启动。
+>
+> 本仓库保留 Vue 3 前端。维护已有项目时，请先核对所用后端版本与接口。
+
 ## go-zero-admin
 
 #### 后端：[https://github.com/yh-zero/go-zero-admin](https://github.com/yh-zero/go-zero-admin)
